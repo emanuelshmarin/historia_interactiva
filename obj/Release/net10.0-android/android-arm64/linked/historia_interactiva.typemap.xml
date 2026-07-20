@@ -1,0 +1,8 @@
+<api type="release" assembly-name="historia_interactiva" mvid="45e89578c2ec41cfa4d3208221c6d598">
+  <module assembly-name="historia_interactiva" mvid="45e89578c2ec41cfa4d3208221c6d598" mvid-bytes="eJXoRezCz0Gk0yCCIcbVmA==">
+    <types-scratch>
+      <entry key="crc640a6f26d72e384d71/MainActivity" java-name="crc640a6f26d72e384d71/MainActivity" managed-type-name="historia_interactiva.MainActivity" token="33554452" />
+      <entry key="crc640a6f26d72e384d71/MainApplication" java-name="crc640a6f26d72e384d71/MainApplication" managed-type-name="historia_interactiva.MainApplication" token="33554453" />
+    </types-scratch>
+  </module>
+</api>
