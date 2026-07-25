@@ -21,7 +21,8 @@ StrokeShape="RoundRectangle 25">
         <VerticalStackLayout>
         <Label 
             Margin="10,20"
-            FontSize="20"
+            FontSize="18"
+            FontFamily="Roboto"
             Text="¿Estás seguro de que querés salir?"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
@@ -33,14 +34,16 @@ StrokeShape="RoundRectangle 25">
 
             <Button
                 WidthRequest="60"
-              FontSize="20"
+              FontSize="18"
+              FontFamily="Roboto"
       Text="SÍ"
       Clicked="Si_Clicked" 
                 />
 
             <Button
                 WidthRequest="60"
-              FontSize="20"
+              FontSize="18"
+              FontFamily="Roboto"
       Text="NO"
       Clicked="No_Clicked" 
                 />

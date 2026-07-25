@@ -23,7 +23,8 @@
 
             <Label
             Text="☰ MENÚ"
-            FontSize="28"
+            FontSize="19"
+                FontFamily="Roboto"
             FontAttributes="Bold"
             HorizontalOptions="Center"
             TextColor="#222"/>
@@ -35,6 +36,7 @@
 
             <Button
             Text="▶ CONTINUAR"
+                FontFamily="Roboto"
             FontSize="18"
             HeightRequest="52"
             CornerRadius="14"
@@ -44,6 +46,7 @@
             <Button
             Text="⌂ MENÚ DE INICIO"
             FontSize="18"
+                FontFamily="Roboto"
             HeightRequest="52"
             CornerRadius="14"
             TextColor="White"
@@ -52,6 +55,7 @@
             <Button
             Text="✕ SALIR"
             FontSize="18"
+                FontFamily="Roboto"
             HeightRequest="52"
             CornerRadius="14"
             TextColor="White"

@@ -22,7 +22,8 @@
 
             <Label
             Text="CONTACTO"
-            FontSize="20"
+            FontSize="19"
+            FontFamily="Roboto"
             FontAttributes="Bold"
             HorizontalOptions="Center"
             TextColor="#222"/>
@@ -36,6 +37,7 @@
             Text="🟢 Whatsapp"
             FontSize="18"
             HeightRequest="52"
+                FontFamily="Roboto"
             CornerRadius="14"
             TextColor="White"
             Clicked="WhatsApp_Clicked"/>
@@ -43,6 +45,7 @@
                 <Button
             Text="✉️ Email"
             FontSize="18"
+                    FontFamily="Roboto"
             HeightRequest="52"
             CornerRadius="14"
             TextColor="White"
@@ -51,6 +54,7 @@
                 <Button
             Text="Volver"
             FontSize="18"
+                    FontFamily="Roboto"
             HeightRequest="52"
             CornerRadius="14"
             TextColor="White"

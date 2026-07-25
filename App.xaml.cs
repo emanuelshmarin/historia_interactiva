@@ -13,6 +13,9 @@ namespace historia_interactiva
         {
             InitializeComponent();
 
+            // Siempre sea tema claro
+            UserAppTheme = AppTheme.Light;
+
             // Acá se carga la historia de la manera más simple
             _ = CargarHistoriaAsync(); // "Fire and forget"
         }

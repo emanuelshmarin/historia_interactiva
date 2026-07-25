@@ -75,7 +75,8 @@
 
                 <Label
         x:Name="narracion"
-        FontSize="22"
+        FontSize="17"
+        FontFamily="Merriweather"
         TextColor="#E5E5E5"
         HorizontalTextAlignment="Start"
         LineHeight="1.45"/>

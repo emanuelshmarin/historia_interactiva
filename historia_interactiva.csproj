@@ -49,31 +49,34 @@
 	</PropertyGroup>
 
 	<PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Release|net10.0-android|AnyCPU'">
-	  <AndroidPackageFormat>apk</AndroidPackageFormat>
-	  <AndroidUseAapt2>True</AndroidUseAapt2>
-	  <AndroidCreatePackagePerAbi>False</AndroidCreatePackagePerAbi>
-	  <AndroidLinkTool>r8</AndroidLinkTool>
-	  <DebugSymbols>True</DebugSymbols>
-	  <AndroidKeyStore>False</AndroidKeyStore>
-	  <AndroidSigningStorePass></AndroidSigningStorePass>
-	  <AndroidSigningKeyAlias>losconvertidos</AndroidSigningKeyAlias>
-	  <AndroidSigningKeyPass>crimenycastigo4</AndroidSigningKeyPass>
-	</PropertyGroup>
+    <AndroidPackageFormat>apk</AndroidPackageFormat>
+    <AndroidUseAapt2>True</AndroidUseAapt2>
+    <AndroidCreatePackagePerAbi>False</AndroidCreatePackagePerAbi>
+    <AndroidLinkTool>r8</AndroidLinkTool>
+    <DebugSymbols>True</DebugSymbols>
+    <AndroidKeyStore>True</AndroidKeyStore>
+    <AndroidSigningKeyStore>historia_new.keystore</AndroidSigningKeyStore>
+    <AndroidSigningStorePass>123456</AndroidSigningStorePass>
+    <AndroidSigningKeyAlias>historia</AndroidSigningKeyAlias>
+    <AndroidSigningKeyPass>123456</AndroidSigningKeyPass>
+</PropertyGroup>
 
-	<PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Debug|net10.0-android|AnyCPU'">
-	  <DebugSymbols>False</DebugSymbols>
-	  <EmbedAssembliesIntoApk>True</EmbedAssembliesIntoApk>
-	  <AndroidKeyStore>False</AndroidKeyStore>
-	  <AndroidSigningStorePass></AndroidSigningStorePass>
-	  <AndroidSigningKeyAlias>losconvertidos</AndroidSigningKeyAlias>
-	  <AndroidSigningKeyPass>crimenycastigo4</AndroidSigningKeyPass>
-	</PropertyGroup>
+<PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Debug|net10.0-android|AnyCPU'">
+    <DebugSymbols>True</DebugSymbols>
+    <DebugType>portable</DebugType>
+    <EmbedAssembliesIntoApk>True</EmbedAssembliesIntoApk>
+    <AndroidKeyStore>False</AndroidKeyStore>
+    <AndroidSigningStorePass></AndroidSigningStorePass>
+    <AndroidSigningKeyAlias>losconvertidos</AndroidSigningKeyAlias>
+    <AndroidSigningKeyPass>crimenycastigo4</AndroidSigningKeyPass>
+</PropertyGroup>
 
 	<ItemGroup>
 		<!-- App Icon -->
-		<MauiIcon Include="Resources\AppIcon\appicon.svg" />
+		<MauiIcon Include="Resources\AppIcon\icono.svg" />
 
 		<!-- Splash Screen -->
+		<MauiSplashScreen Include="Resources\Splash\lechuza_games.png" />
 
 		<!-- Images -->
 		<MauiImage Include="Resources\Images\*" />
@@ -86,14 +89,14 @@
 	</ItemGroup>
 
 	<ItemGroup>
+	  <None Remove="Resources\Splash\lechuza_games.png" />
+	</ItemGroup>
+
+	<ItemGroup>
 	  <Content Include="..\..\..\..\Desktop\Datos\APPs\redimensionar\id12.png" Link="Resources\Images\id12.png" />
 	  <Content Include="..\..\..\..\Desktop\Datos\APPs\redimensionar\id21.png" Link="Resources\Images\id21.png" />
 	  <Content Include="..\..\..\..\Desktop\Datos\APPs\redimensionar\id25.png" Link="Resources\Images\id25.png" />
 	  <Content Include="..\..\..\..\Desktop\Datos\APPs\redimensionar\id26.png" Link="Resources\Images\id26.png" />
-	</ItemGroup>
-
-	<ItemGroup>
-	  <MauiSplashScreen Include="Resources\Splash\lechuza_games.png" />
 	</ItemGroup>
 
 	<ItemGroup>
@@ -121,6 +124,10 @@
 	  <MauiXaml Update="Popups\SalirPopup.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
+	</ItemGroup>
+
+	<ItemGroup>
+	  <MauiSplashScreen Include="Resources\Splash\lechuza_games.png" />
 	</ItemGroup>
 
 </Project>

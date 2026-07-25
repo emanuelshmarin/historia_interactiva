@@ -4,6 +4,7 @@ using historia_interactiva.Clases;
 using historia_interactiva.Popups;
 using historia_interactiva.Servicios;
 using Microsoft.Maui.Graphics.Text;
+using static System.Net.Mime.MediaTypeNames;
 namespace historia_interactiva;
 
 [QueryProperty(nameof(Escena), "escena")]
@@ -13,7 +14,11 @@ public partial class LecturaPage : ContentPage
 
     GuardadoServicio guardado = new GuardadoServicio();
 
+    bool primeraEjecucion = true;
+
     public int EscenaActualId;
+
+    string nombre_personaje;
 
     // Esta sirve para volver a la misma pagina, es problema del menu - continuar
     private static int _escenaActualId;
@@ -26,6 +31,7 @@ public partial class LecturaPage : ContentPage
             CambiarEscena(EscenaActualId);
         }
     }
+
     public LecturaPage()
     {
         InitializeComponent();
@@ -39,9 +45,14 @@ public partial class LecturaPage : ContentPage
 
         CambiarEscena(EscenaActualId);
     }
-    
+
     public async Task CambiarEscena(int opcion)
     {
+        if (primeraEjecucion)
+        {
+            primeraEjecucion = false;
+            await Task.Delay(250); // le da tiempo a que la página termine de renderizarse
+        }
         // Cargo los datos de la escena en variables mas descriptivas
         TipoEscena tipoEscena = HistoriaCompleta[opcion].Tipo;
 
@@ -54,8 +65,6 @@ public partial class LecturaPage : ContentPage
         List<Opcion> opciones = HistoriaCompleta[opcion].Opciones;
 
         // Agrego informacion en común y borro los botones
-
-        nombrePersonaje.Text = personaje;
 
         ImagenIlustrativa.Source = imagen;
 
@@ -85,8 +94,8 @@ public partial class LecturaPage : ContentPage
             miBoton.MinimumHeightRequest = 60;
             miBoton.VerticalOptions = LayoutOptions.Start;
             miBoton.TextColor = Colors.White;
-            miBoton.FontSize = 22;
-            miBoton.FontFamily = "OpenSansRegular";
+            miBoton.FontSize = 17;
+            miBoton.FontFamily = "Merriweather";
             miBoton.CornerRadius = 18;
             miBoton.Padding = new Thickness(10);
             miBoton.Margin = new Thickness(0, 4);
@@ -100,7 +109,7 @@ public partial class LecturaPage : ContentPage
 
             // Se le agrega un "-" al texto del botón si es una escena de diálogo
             else
-            { miBoton.Text = $"-{boton.Texto}"; }
+            { miBoton.Text = $"—{boton.Texto}"; }
 
             miBoton.Clicked += (sender, e) =>
             {
@@ -112,11 +121,34 @@ public partial class LecturaPage : ContentPage
 
             OpcionesContainer.Add(miBoton);
         }
+
         await ScroLectura.ScrollToAsync(0, 0, false);
+         
+        // Animar el nombre
+        if (nombre_personaje == personaje)
+        {
+            nombrePersonaje.Text = personaje;
+        }
+        else
+        {
+            nombrePersonaje.Text = new string(' ', personaje.Length);
+
+            for (int i = 0; i < personaje.Length; i++)
+            {
+                nombrePersonaje.Text = nombrePersonaje.Text.Remove(personaje.Length - 1);
+                nombrePersonaje.Text = nombrePersonaje.Text.Insert(i, personaje[i].ToString());
+                await Task.Delay(180);
+            }
+        }
+
+        nombre_personaje = personaje;
+
     }
 
     private async void Menu_Clicked(object sender, EventArgs e)
     {
+        guardado.GuardarEscena(EscenaActualId);
+
         var popup = new MenuPopup();
 
         await this.ShowPopupAsync(popup);

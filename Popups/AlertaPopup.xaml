@@ -20,13 +20,15 @@ StrokeShape="RoundRectangle 25">
         <VerticalStackLayout>
             <Label 
             Margin="10,20"
-            FontSize="20"
+            FontSize="18"
+            FontFamily="Roboto"
             Text="¿Estás seguro de que querés empezar una lectura desde cero?"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
             <Label 
             Margin="10,20"
-            FontSize="20"
+            FontSize="18"
+            FontFamily="Roboto"
             Text="Al hacerlo vas a perder todos tus avances."
             FontAttributes="Bold"
             VerticalOptions="Center" 
@@ -39,13 +41,15 @@ StrokeShape="RoundRectangle 25">
 
                 <Button
                     WidthRequest="60"
-              FontSize="20"
+              FontSize="18"
+              FontFamily="Roboto"
       Text="SÍ"
       Clicked="Si_Clicked" />
 
                 <Button
                     WidthRequest="60"
-              FontSize="20"
+              FontSize="18"
+              FontFamily="Roboto"
       Text="NO"
       Clicked="No_Clicked" />
 

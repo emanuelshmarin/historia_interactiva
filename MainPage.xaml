@@ -21,14 +21,14 @@
 
         <!-- Contenedor para los botones, alineado al final de la pantalla -->
         <VerticalStackLayout Grid.Row="1"
-                             Padding="130, 0, 130, 40"
+                             Padding="30, 0, 30, 40"
                              Spacing="15"
-                             HorizontalOptions="Fill"
+                             HorizontalOptions="Center"
                              VerticalOptions="Center">
-            <Button x:Name="Leer" Text="NUEVA LECTURA" Clicked="leerHistoria" />
-            <Button x:Name="Cargar" Text="CONTINUAR LEYENDO" Clicked="cargarPartida" />
-            <Button x:Name="Contacto" Text="CONTACTO" Clicked="contactar" />
-            <Button x:Name="Salir" Text="SALIR" Clicked="salirDeLaApp"/>
+            <Button x:Name="Leer" Text="NUEVA LECTURA" Clicked="leerHistoria" FontFamily="Roboto"/>
+            <Button x:Name="Cargar" Text="CONTINUAR LEYENDO" Clicked="cargarPartida" FontFamily="Roboto"/>
+            <Button x:Name="Contacto" Text="CONTACTO" Clicked="contactar" FontFamily="Roboto"/>
+            <Button x:Name="Salir" Text="SALIR" Clicked="salirDeLaApp" FontFamily="Roboto"/>
         </VerticalStackLayout>
     </Grid>
 </ContentPage>
