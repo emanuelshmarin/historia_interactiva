@@ -73,10 +73,10 @@
 
 	<ItemGroup>
 		<!-- App Icon -->
-		<MauiIcon Include="Resources\AppIcon\icono.svg" />
+		<MauiIcon Include="Resources\AppIcon\icono.svg" Color="#FFFFFF"/>
 
 		<!-- Splash Screen -->
-		<MauiSplashScreen Include="Resources\Splash\lechuza_games.png" />
+		<MauiSplashScreen Include="Resources\Splash\lechuza_games.png" BaseSize="300,650"/>
 
 		<!-- Images -->
 		<MauiImage Include="Resources\Images\*" />

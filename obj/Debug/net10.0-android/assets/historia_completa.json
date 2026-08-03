@@ -1,0 +1,745 @@
+[
+  {
+    "Id": 0,
+    "Tipo": 0,
+    "Personaje": "Octavio",
+    "Texto": "Desde adentro del restaurante, ves como el viento empuja papeles y hojas secas contra los vidrios. Afuera la calle está llena de autos abandonados y corroídos por el oxido. \nAunque eras muy chico algo te acordás: las familias intentando huir, las calles congestionadas y la desesperación. Nadie sabia lo que estaba pasando, pero para esa altura ya todos tenían la seguridad de que era algo terrible. \nTenés que moverte, está claro que ninguna de esas cosas merodea el lugar. \nEmpujás la puerta con el hombro, lo mínimo para pasar, y el ruido del metal raspando el piso te hace apretar los dientes. \nTe ocultás detrás de un colectivo, agudizas los oídos en busca de pasos, de algún movimiento. Y aunque no escuchás nada la sensación de estar siendo observado sigue ahí. Capaz tu vieja tenia razón y no tendrías que haber salido una tercera vez. \nEscuchás una voz. Tu respiración se corta.\nEs la radio. La acercás a la oreja, pero la estática no te deja escuchar. La golpeás con la palma un par de veces y volvés a intentarlo.\n—…iete..? ¿Diecisiete? Confirmar posición.",
+    "Opciones": [
+      {
+        "Texto": "Contestar",
+        "IdDestino": 1
+      },
+      {
+        "Texto": "Ignorar",
+        "IdDestino": 6
+      }
+    ]
+  },
+  {
+    "Id": 1,
+    "Tipo": 1,
+    "Personaje": "Octavio",
+    "Texto": "Pensamos que habías caído. ¿Dónde estás?",
+    "Opciones": [
+      {
+        "Texto": "Calle Mitre, a la altura del supermercado. Y mi nombre es Octavio.",
+        "IdDestino": 2
+      },
+      {
+        "Texto": "No tengo idea, creo que estoy perdido.",
+        "IdDestino": 3
+      },
+      {
+        "Texto": "¿Y eso qué te importa?",
+        "IdDestino": 4
+      }
+    ]
+  },
+  {
+    "Id": 2,
+    "Tipo": 1,
+    "Personaje": "Octavio",
+    "Texto": "Perfecto, die-ci-sie-te. Tenés una farmacia a dos cuadras. Buscamos antibióticos o analgésicos. Ya fue un buscador hace una semana, así que vas a tener que revisar el depósito.",
+    "Opciones": [
+      {
+        "Texto": "¿Cuánto tiempo tengo?",
+        "IdDestino": 5
+      },
+      {
+        "Texto": "Entendido.",
+        "IdDestino": 5
+      }
+    ]
+  },
+  {
+    "Id": 3,
+    "Tipo": 1,
+    "Personaje": "Octavio",
+    "Texto": "Entonces orientate. No te pagamos por perderte. Buscá referencias y reportá cuando tengas algo claro.",
+    "Opciones": [
+      {
+        "Texto": "Estoy frente a un supermercado.",
+        "IdDestino": 2
+      },
+      {
+        "Texto": "Voy a avanzar igual.",
+        "IdDestino": 5
+      }
+    ]
+  },
+  {
+    "Id": 4,
+    "Tipo": 1,
+    "Personaje": "Octavio",
+    "Texto": "Porque si no volvés con algo útil, no volvés. Y no estamos para perder más buscadores hoy.",
+    "Opciones": [
+      {
+        "Texto": "Estoy cerca de un supermercado, por lo menos decime un lugar donde pueda encontrar algo que valga la pena.",
+        "IdDestino": 2
+      },
+      {
+        "Texto": "Corto transmisión.",
+        "IdDestino": 5
+      }
+    ]
+  },
+  {
+    "Id": 5,
+    "Tipo": 0,
+    "Personaje": "Octavio",
+    "Texto": "La transmisión se corta de golpe. Ya te dieron las ordenes; no les interesa seguir escuchándote. \nLa bronca te sube por la garganta como un ácido, no tendrías que haber contestado. \nMirás el deicisiete que te escribieron en la manga de la campera. Pasás la mano por encima y los números se corren. Así de fácil es borrarte. Si no volvés le asignan ese número a otro y a vos te olvidan. No hay ceremonia, no hay despedidas; solo espacio para el que sigue, y siempre hay alguien dispuesto a arriesgarse. \nEl que no consigue nada no cobra, te repetís esa frase para calmarte: tenés que conseguir algo para que todo el riesgo valga la pena. \nNo es un favor para ellos, lo estás haciendo por vos. \nMirás calle adelante y evaluás opciones: la farmacia está a dos cuadras, el supermercado justo enfrente y el edificio de oficinas en la esquina tiene la puerta abierta.",
+    "Opciones": [
+      {
+        "Texto": "Ir a la farmacia",
+        "IdDestino": 7
+      },
+      {
+        "Texto": "Entrar al supermercado",
+        "IdDestino": 8
+      },
+      {
+        "Texto": "Revisar el edificio de oficinas",
+        "IdDestino": 9
+      }
+    ]
+  },
+  {
+    "Id": 6,
+    "Tipo": 0,
+    "Personaje": "Octavio",
+    "Texto": "Hoy no andás con ganas de que te den órdenes. Además, ya sabés qué tenés que hacer; no hace falta que un oficial prepotente te lo recuerde de mala gana. Es la tercera vez que salís como buscador y la lista jamás cambia: medicamentos, baterías, comida enlatada; todas esas cosas que no podés pagar, cosas que valen más que vos.\nSi lográs juntar bastantes te pagan bien, aunque nunca lo que ganarías vendiendolas vos. Si no te revisaran al volver… pero no hay forma de quedarte nada. La única forma de entrar y salir de la ciudad es por ese túnel; todos los otros accesos están rodeados de esas cosas.\nMirás el deicisiete que te escribieron en la manga de tu campera. Pasás la mano por encima y los números se corren. Así de fácil es para ellos borrarte. Si no volvés le asignan ese número a otro y a vos te olvidan. No hay ceremonia, no hay despedidas; solo espacio para el que sigue, y siempre hay alguien dispuesto a arriesgarse.\nMirás la calle y evaluás tus opciones: la farmacia está a dos cuadras, el supermercado justo enfrente y el edificio de oficinas en la esquina tiene la puerta abierta.",
+    "Opciones": [
+      {
+        "Texto": "Ir a la farmacia",
+        "IdDestino": 7
+      },
+      {
+        "Texto": "Entrar al supermercado",
+        "IdDestino": 8
+      },
+      {
+        "Texto": "Revisar el edificio de oficinas",
+        "IdDestino": 9
+      }
+    ]
+  },
+  {
+    "Id": 7,
+    "Tipo": 0,
+    "Personaje": "Octavio",
+    "Texto": "La persiana metálica de la farmacia está levantada apenas. Lo justo para arrastrarte por debajo. Del otro lado, el aire es denso, cargado de polvo y con un olor agrio que no terminás de reconocer.\nEncendés la linterna y el haz ilumina estantes vacíos, cajas abiertas y frascos rotos desparramados por el piso; ahí no hay nada de utilidad. \nSaltás el mostrador y te metés en la parte de atrás. Un pasillo largo, con tres puertas. Avanzás con los sentidos agudizados, apuntando la linterna ante el mínimo sonido o movimiento. Nunca conviene adentrarse tanto. Escuchaste historias sobre esas cosas atrapadas durante años, encerradas en lugares así, acumulando rabia y hambre. \nBasta. Concentrate. No te queda más que avanzar si querés conseguir algo. \nEl primer cuarto es el baño, en el segundo hay un escritorio con una computadora. Abrís la última puerta: el depósito es más grande de lo que pensabas. Recorrés las estanterías y vas guardando en la mochila antibióticos y analgésicos; lo que mejor se paga.\nEntonces la escuchás. \nUna voz. No entendés qué dice; es apenas un murmullo, como si alguien hablara a través de varias capas de tela.",
+    "Opciones": [
+      {
+        "Texto": "Seguir la voz",
+        "IdDestino": 10
+      },
+      {
+        "Texto": "Salir de ahí",
+        "IdDestino": 11
+      }
+    ]
+  },
+  {
+    "Id": 8,
+    "Tipo": 0,
+    "Personaje": "Octavio",
+    "Texto": "Entrás al supermercado pisando vidrios rotos. \nEncendés la linterna y las góndolas vacías proyectan sombras largas sobre envoltorios rotos y un par de changuitos volcados. \nNo vas a encontrar nada útil cerca de la entrada. \nTenés que avanzar hacia el fondo, a la oscuridad; ahí va a estar el depósito.\nAlgo cruje cuando apoyás el pie. Te quedás quieto, escuchando.\nNunca conviene adentrarse tanto. Escuchaste historias sobre esas cosas atrapadas durante años, encerradas en lugares así, acumulando rabia y hambre. \nEstás por seguir cuando aparece. \nUna voz tan baja que es imposible distinguir qué dice, pero humana. \nSi querés saber quién o qué es, no tenés más opciones que avanzar.",
+    "Opciones": [
+      {
+        "Texto": "Seguir la voz",
+        "IdDestino": 10
+      },
+      {
+        "Texto": "Salir de ahí",
+        "IdDestino": 11
+      }
+    ]
+  },
+  {
+    "Id": 9,
+    "Tipo": 0,
+    "Personaje": "Octavio",
+    "Texto": "El hall del edificio está en penumbras y los molinetes torcidos apenas dejan espacio para pasar. \nSubís las escaleras hasta el primer piso y el eco de tus pasos rebota en las paredes vacías.\nEncendés la linterna y recorrés un pasillo de puertas cerradas. No sabés qué estás buscando, pero es un lugar que los buscadores todavía no tocaron, así que tal vez podría haber algo valioso esperando. \nUn murmullo te saca de tus pensamientos. \nNo te movés. \nNo respirás. \nNunca conviene adentrarse tanto. Escuchaste historias sobre esas cosas atrapadas durante años, encerradas en lugares así, acumulando rabia y hambre. \nAhí está otra vez. Viene del final del corredor, donde hay una puerta apenas abierta.",
+    "Opciones": [
+      {
+        "Texto": "Seguir la voz",
+        "IdDestino": 10
+      },
+      {
+        "Texto": "Salir de ahí",
+        "IdDestino": 11
+      }
+    ]
+  },
+  {
+    "Id": 10,
+    "Tipo": 0,
+    "Personaje": "Octavio",
+    "Texto": "Te acercás despacio hacia la habitación de donde viene la voz. Empujás la puerta y entrás con la linterna en alto, más para golpear que para alumbrar. \nLa habitación está vacía.\nAvanzás para investigar y apenas das un paso la puerta se cierra detrás tuyo. \nIntentás abrirla. Algo la está trabando desde afuera.\nEscuchás pasos. Alguien que se aleja.\nGolpeás la puerta una vez, dos. Nadie responde. El aire empieza a sentirse más pesado. La cabeza te da vueltas. \nTe desmayás.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 12
+      }
+    ]
+  },
+  {
+    "Id": 11,
+    "Tipo": 0,
+    "Personaje": "Octavio",
+    "Texto": "Decidís no seguir la voz; la curiosidad era para otros tiempos. Retrocedés con cuidado hacia la salida sin dejar de iluminar los rincones oscuros.\nTal vez, si hubieras iluminado antes, habrías visto algo antes de que el suelo cediera bajo tus pies. Caés al vacío, agitando los brazos en busca de algo de donde agarrarte. \nEl golpe contra el fondo te vacía los pulmones. \nSoltás la linterna. \nIntentás moverte. Te das vuelta y una puntada te baja por toda la columna. \nDesde el fondo del pozo mirás hacia arriba y ves a alguien asomarse. No distinguís más que una silueta inclinándose sobre el borde.\nEs lo último que ves antes de que todo se vuelva negro.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 12
+      }
+    ]
+  },
+  {
+    "Id": 12,
+    "Tipo": 0,
+    "Personaje": "El toro",
+    "Texto": "Escuchás los golpes de los pibes contra las bolsas de boxeo. La transpiración te cae a chorros por la frente y te hace arder los ojos. \nDescargás otra combinación: jab, recto, cruzado y terminás con un gancho al mentón; ese golpe que esperaba el público cada vez que te veía pelear. \nPero eso fue hace más de diez años, antes de que el mundo y tu carrera se fueran a la mierda. \nLa cadena cruje con cada trompada y el sonido se mezcla con el jadeo de los pibes que entrenan a tu alrededor. \nNo hay música que tape nada. La poca electricidad la usás para iluminar el gimnasio. Por eso escuchás los otros golpes, esos que vienen de afuera. \nAlguien toca la puerta y vos frenás un cross en medio del aire.",
+    "Opciones": [
+      {
+        "Texto": "Ir a ver quién es",
+        "IdDestino": 13
+      },
+      {
+        "Texto": "Seguir entrenando",
+        "IdDestino": 14
+      }
+    ]
+  },
+  {
+    "Id": 13,
+    "Tipo": 0,
+    "Personaje": "El toro",
+    "Texto": "La bolsa queda balanceándose mientras te alejás. El eco del último golpe todavía vibra en la cadena. \nAntes de ir hacia la puerta te detenés un segundo en Lucrecia, una de tus mejores pupilas. Podrías sacarla campeona, pero ya no existen los campeonatos ni los cinturones. Lo máximo que le pudiste ofrecer es un cuarto en el gimnasio para que deje de dormir en la calle. \nLe indicás que no regale el mentón cuando vuelve del jab y caminás hacia la puerta. Los pibes bajan el ritmo. Nadie habla.\nEl golpe vuelve. Esta vez más fuerte. No es alguien con paciencia.\nCorrés el pasador de hierro. La chapa está fría. Cuando abrís, el viento entra primero, cargado de polvo y olor a tierra húmeda.\nAfuera está tu hermana. Los gestos desencajados y los ojos rojos de llorar no presagian nada bueno.\nEntra con una firmeza de movimiento que no concuerdan con su expresion.\n—Necesito que me ayudés, Octavio desapareció.\nTardás unos segundos en comprender lo que dijo. Lucrecia se aleja de la bolsa y te pregunta en voz baja si necesitás ayuda.\nEl viento afuera se agita cada vez más.",
+    "Opciones": [
+      {
+        "Texto": "Llevarla a los vestuarios para hablar más cómodos",
+        "IdDestino": 15
+      },
+      {
+        "Texto": "Decirle a los púpilos que se terminó la clase",
+        "IdDestino": 16
+      }
+    ]
+  },
+  {
+    "Id": 14,
+    "Tipo": 0,
+    "Personaje": "El toro",
+    "Texto": "Los golpes frenan con la campana del round. Respirás profundo y de a poco vas recuperando el aire. \n Mirás el reloj: tres, dos, uno.\nLa campana da inicio al siguiente round y todos vuelven a sus lugares. Vos recorrés el gimnasio dando indicaciones. \n—No bajés la guardía. \n—Cuidado con cruzar las piernas. \n—Girá más la cintura con el cross. \nTe detenés en Lucrecia, una de tus mejores pupilas. Podrías sacarla campeona, pero ya no existen los campeonatos ni los cinturones. La máximo que le pudiste ofrecer es un cuarto en el gimnasio para que deje de dormir en la calle. \nLos golpes en la puerta te sacan de tus pensamientos. Esta vez son más fuertes, más continuos, más desesperados.\nTodos van frenando y mirándose entre sí. Te parece escuchar un llanto. Lucrecia mirá a la puerta y después a vos. \nDas unos pasos apurados y abrís. \nTu hermana se tira encima tuyo, te abraza y llora desconsolada. Tarda un rato en poder levantar la mirada. \n—Algo le pasó a Octavio.",
+    "Opciones": [
+      {
+        "Texto": "Llevarla a los vestuarios para hablar más cómodos",
+        "IdDestino": 15
+      },
+      {
+        "Texto": "Decirle a los púpilos que se terminó la clase",
+        "IdDestino": 16
+      }
+    ]
+  },
+  {
+    "Id": 15,
+    "Tipo": 0,
+    "Personaje": "El toro",
+    "Texto": "Ya adentro del vestuario, sentados, ella se seca las lagrimas y se aparta un poco de vos. En el gimnasio los golpes van bajando de intensidad. \nTu hermana suspira profundo un par de veces, como intentando acomodar sus pensamientos. \nLa agarrás de las manos y la mirás a los ojos. \nEn cinco minutos te cuenta todo. \nTu sobrino se enlistó por tercera vez como buscador. Estaba confiado: las dos veces anteriores habían salido bien. \n—Me dijo que era la última vez. Me lo juró. No quería que lo hiciera, pero no pude convencerlo. \nAyer había llegado el último de su grupo. Nadie supo decirle nada. \nLe perdieron rastro por calle Mitre, por la zona del centro.",
+    "Opciones": [
+      {
+        "Texto": "-¿Quedate tranquila, voy a ir a hablar con los del sector blanco?",
+        "IdDestino": 17
+      },
+      {
+        "Texto": "-¿Qué necesitás?",
+        "IdDestino": 18
+      }
+    ]
+  },
+  {
+    "Id": 16,
+    "Tipo": 0,
+    "Personaje": "El toro",
+    "Texto": "Los pibes se sacan los guantes; la mayoría se dejan las vendas mientras se ponen la ropa sobre el sudor. Todos se van despidiendo. Evitan mirarte. \nSolamente Lucrecia hace un gesto de querer decir algo, pero se frena al ver que sus compañeros salen con rapidez. Le decís gracias con un movimiento de cabeza. \nLa puerta se cierra, el gimnasio queda en silencio.\nEn cinco minutos tu hermano te cuenta todo. \nTu sobrino se enlistó por tercera vez como buscador. Estaba confiado: las dos salidas anteriores habían salido bien. Ella no quería que lo hiciera, pero no pude convencerlo. \nAyer llegó el último de su grupo, nadie pudo decirle nada. \nLe perdieron el rastro por calle Mitre, en la zona del centro.",
+    "Opciones": [
+      {
+        "Texto": "-¿Quedate tranquila, voy a ir a hablar con los del sector blanco?",
+        "IdDestino": 17
+      },
+      {
+        "Texto": "-¿Qué necesitás?",
+        "IdDestino": 18
+      }
+    ]
+  },
+  {
+    "Id": 17,
+    "Tipo": 1,
+    "Personaje": "El toro",
+    "Texto": "Ya fui a hablar, fue lo primero que hice. Sabés como nos tratan a nosotros, somos basura, somos descartables. Me dijeron que mi hijo conocia los riesgos, que al menos salió bien dos veces, que disfrute que de seguro había ganado bien. \nNecesito saber que pasó. No me mirés así, vos te pensás que yo no sé que de seguro mi hijo está muerto. Pero yo no puedo ir, se me rieron en la cara, no permiten a gente de mi edad. Pero tengo que estar segura.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 19
+      }
+    ]
+  },
+  {
+    "Id": 18,
+    "Tipo": 1,
+    "Personaje": "El toro",
+    "Texto": "Necesito saber que pasó. No me mirés así, vos te pensás que yo no sé que de seguro mi hijo está muerto. Pero yo no puedo ir, se me rieron en la cara, no permiten gente de mi edad. Pero tengo que estar segura.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 19
+      }
+    ]
+  },
+  {
+    "Id": 19,
+    "Tipo": 0,
+    "Personaje": "El toro",
+    "Texto": "Solamente cuando le prometiste una y otra vez que ibas a buscar a Octavio lograste que tu hermana se calme. Después la acompañaste a su casa, le volviste a repetir lo mismo y solo ahí pudiste volver al gimnasio. \nAhora que estás solo no podés parar de pensar. \nLos cuatro rounds sin descanso tirando golpes como bombas te cansaron el cuerpo, pero tu mente no para. \nSabés que las posibilidades de que tu sobrino esté vivo son mínimas, pero ahí están, suficientes como para que te arriesgues y te enlistés como buscador. \nSe lo debés a tu hermana. \nElla necesita saber si está vivo o muerto. \nPero hay una pregunta, algo que ni vos ni ella se atrevieron ni a sugerir: ¿Y si está muerto, pero vivo? \nNo te impresionan los convertidos. Nunca lo hicieron. Pero es distinto cuando lo conocías, cuando conversaste alguna vez. Y estamos hablando de tu sobrino, al que tuviste en brazos cuando era un bebé, al que viste crecer. \nPero mejor dejar de pensar. Apagar esas ideas.",
+    "Opciones": [
+      {
+        "Texto": "Encender la radio",
+        "IdDestino": 20
+      }
+    ]
+  },
+  {
+    "Id": 20,
+    "Tipo": 0,
+    "Personaje": "El toro",
+    "Texto": "Vas hasta un estante y prendés la radio. La señal entra con estática un buen rato. Al menos tapa tus pensamientos. \nA los minutos empieza una música marcial. Aunque la escuchaste muchas veces no tenés idea como se llama. Sabés que en unos segundo va a empezar el discurso. \n—Somos cincuenta mil viviendo en el Sector Rojo. Cincuenta mil rodeando a poco más de quinientos de ellos en el Sector Blanco. Nos usan como escudo. Para nosotros, las chapas oxidadas que nos separan de esas criaturas. Para ellos, un muro humano y otro de ladrillos. \nHoy se confirmó una nueva baja de un buscador. \nPorque también nos empujan ahí: a conseguir sus caprichos, su comida, cosas que nunca vamos a consumir, pero por las que igual nos jugamos la vida. \nEsto se va a terminar. Pronto va a llegar la revolución, solo hace falta la chispa que haga explotar todo este sistema por los aires. \nReconocés la voz.\nSamuel.\nEl que dejó el Sector Blanco para venirse a vivir acá, entre humedad, hambre y pobreza. \nEl que todavía habla de revolución como si fuera una posibilidad y no un recuerdo viejo.\nLo respetan. Claro que lo respetan.\nPero nada va a encenderse nunca.\nYa nadie espera la chispa. \nEsto va seguir así. \nY mañana vas a ser un buscador y tu nombre va a ser un número.",
+    "Opciones": [
+      {
+        "Texto": "Apagar la radio e intentar dormir",
+        "IdDestino": 21
+      }
+    ]
+  },
+  {
+    "Id": 21,
+    "Tipo": 0,
+    "Personaje": "Lucrecia",
+    "Texto": "Lucrecia, eh. Te dijo el reclutador leyendo la planilla para enlistarse. Hubieras preferido que te hablen con desprecio; a eso estás acostumbrada. Pero te miró como si te desvistiera y la bronca y el asco te subieron a la garganta. \nTe tocó el brazo con el índice, cruzó mirada con otro y se rieron. Y a vos te dieron ganas de probar un par de combinaciones en sus caras.\nPero ya está. \nLo hiciste. \nNo le preguntaste al Toro. Ya sabías qué iba a decir. Ahora tu firma estaba en esa planilla y no hay forma de arrepentirse. \nEl Toro no te va a obligar a pagar con los meses de cárcel por desertar. Se lo debés después de que te diera un lugar donde vivir cuando estabas en la calle. \nAdemás, es un tipo fuerte, pero no tiene los reflejos de alguien joven, ni su agilidad. \nMañana a las seis vas a salir como buscador. \nNi el Toro ni nadie puede cambiar eso.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 22
+      }
+    ]
+  },
+  {
+    "Id": 22,
+    "Tipo": 0,
+    "Personaje": "Lucrecia",
+    "Texto": "Ni bien entraste al galpón donde se reúnen los buscadores te pareció que estabas en el gimnasio, el mismo olor a humedad y transpiración.\nPero te diste cuenta que ahí falta el aire, que algo en el lugar te oprime el pecho. \nEstán en fila y un foco deja todo en penumbras. Nadie habla, apenas se murmuran algunos comentarios. Todos parecen intranquilos a excepción de un hombrecito que se toca el bigote con gesto calmo. \nAl frente, hay mochilas apiladas contra la pared y una docena de linternas sobre una mesa, como si fueran diplomas.\nEl toro no te mirá, pero es obvio que ya te vio. Tiene la mandíbula apretada con ese gesto que le vez siempre que está a segundos de subir pelear al ring. No puede decirte nada, no ahora, eso va a venir después, pero para cuando llegue ese momento ya van a estar afuera.\nEl oficial aparece desde el fondo. \nUniforme negro. Botas lustradas. Dos pistolas cruzadas en el pecho. \nCamina lento, como si todo le perteneciera; los mira como si estuviera eligiendo ganado.\nSe detiene frente a vos.\n—Nombre.\n—Lucrecia—decís.\nEl tipo sonríe.\n—¿Y qué sabés hacer, Lucrecia?\nNo respondés; sabés que no le interesa tu respuesta.\nTe recorre con la mirada y se detiene en tus pechos. Levanta la mano. \nSi llega a tocarte no te vas a poder aguantar. \nCerrás la izquierda preparando el golpe, pero, como si se arrepintiera, la baja y acercá su cara a la tuya. Sentís su aliento pesado, pero no bajás la mirada. \n—Porque si es lo que parece, acá no te va a servir de mucho.—dice y se aleja riendo. \nAlgunos en la fila ríen también.",
+    "Opciones": [
+      {
+        "Texto": "Permanecer en silencio",
+        "IdDestino": 23
+      },
+      {
+        "Texto": "Decirle estupido por lo bajo",
+        "IdDestino": 24
+      }
+    ]
+  },
+  {
+    "Id": 23,
+    "Tipo": 0,
+    "Personaje": "Lucrecia",
+    "Texto": "Lo mejor es quedarse callada hasta que sea un buen momento de hablar. Eso lo aprendiste en la calle. Eso y otras cosas que no querés recordar. \nAdemás, sabés que si ese oficial te hace algo, el Toro va a saltar por vos. \nPero con él no va a ser condescendiente; es un tipo demasiado grande. \nCon vos es distinto: piensa que sos débil y eso te da una ventaja.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 25
+      }
+    ]
+  },
+  {
+    "Id": 24,
+    "Tipo": 0,
+    "Personaje": "Lucrecia",
+    "Texto": "A todos parece cortaseles la respiración. Hasta al oficial, que se queda un segundo dudando si de verdad escuchó lo que dijiste. \nLlevá sus manos a las armas y las dejá ahí. \nGira la cabeza y te ubicá en la fila. Sonrié y cuando lo hace de pronto parece tener demasiados dientes.\n—¿Querés decirme algo? \nNo tendrías que haber hablado; te ganó la bronca. \nEl oficial saca una de sus armas. Un murmullo que dura una fracción de segundo se apodera del lugar. Tuerce la cabeza, y sin dejar de sonreír te apoya el caño en el cuello. Te acaricia con el arma y no podés evitar el gesto de asco. \n—Vamos o salir o qué —es la voz del toro. \nEl oficial gira la cabeza hacia él, sorprendido. En un segundo cambia otra vez de expresión: del enojo y la sorpresa pasa al hartazgo. \n—Bueno, veo que están todos muy apurados por salir a que los despedacen a mordiscos. Vamos a hacer una cosa: les voy a sacar un poco de peso así van más rápidos. Yo creo que con la mitad de las linternas van a andar mejor.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 26
+      }
+    ]
+  },
+  {
+    "Id": 25,
+    "Tipo": 0,
+    "Personaje": "Ramiro",
+    "Texto": "Te acomodás el bigote. Es uno de los pocos gestos que te permitís. \nYa terminó. \nEl oficial siguió de largo. \nNadie dijo nada. \nNi la chica ni ese grandote que deben ser amantes o algo así. Te diste cuenta por como se miraban al entrar. \nY además viste cómo el grandote apretó la mandíbula cuando el oficial se le acercó a la chica. Lo notaste. No habló, pero estuvo a punto de hacerlo.\nEse tipo puede traer problemas. Tenés que tenerlo lejos. \nSi sobreviviste en nueve salidas es porque sabés observar estas cosas. \nPor eso y porque de seguro nadie recuerda tu nombre: Ramiro.\nA nadie le suena de nada; esa es la clave. \nEl oficial empieza a explicar las reglas. No prestás atención, fingís hacerlo. \nMirás la mochila en el piso y pensás lo mismo de siempre: no viniste a cambiar nada. Viniste a volver.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 27
+      }
+    ]
+  },
+  {
+    "Id": 26,
+    "Tipo": 0,
+    "Personaje": "Ramiro",
+    "Texto": "Te acomodas el bigote, nervioso. Sabías que esto iba a pasar. Desde que viste las miradas entre esa piba y el grandote te diste cuenta que iban a traer problemas. Deben ser amantes o algo así. \nNueve salidas como buscador te dan algo de experiencia. Eso y que siempre fuiste observador. Escuchar mucho y no decir nada, esa es la clave. Eso te hace pasar desapercibido. Nueve salidas y ningún oficial sabe que tu nombre es Ramiro. Eso es bueno. \nNo es la primera vez que sacan las linternas. \nLa última vez tres no volvieron. La oscuridad ahí afuera es una tumba. \nPensás que tenés que alejarte del grandote y de esa piba. Son una bomba de tiempo. Alguien que no sabe callarse no es buena compañía.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 27
+      }
+    ]
+  },
+  {
+    "Id": 27,
+    "Tipo": 0,
+    "Personaje": "El toro",
+    "Texto": "Te costó no decir nada, como ahora te cuesta dejar de tener los puños cerrados. \nLos años de boxeador se notan siempre en las manos. \nNo podés creer que Lucrecia este ahí. \nLa viste y lo primero que pensaste es que te ganaste un problema. Y ya arrancaron. Es muy joven y muy linda para estar rodeado de estos tipos. \nEl gimnasio es distinto. Ahí hay respeto y si no hay el que mandás sos vos. \nYa sabés porque lo hace. Lo entendés. Piensa que te debe un favor por sacarla de la calle, pero no te debe nada. \nEl imbécil del oficial terminó de dar las indicaciones. No querés ni escucharlo. Además, vos salís para buscar a Octavio o, en realidad, a encontrar una respuesta para tu hermana y darle un poco de paz. \n—Ey, grandote —El que te habla es el oficial—. Vos vas con la piba, ya que tanto te preocupa. \n—Y vos, sí, vos. Deja de joder con ese bigote y andá con ellos. \nVes que el tipo quiere decir algo. Apenas abre la boca, pero se calla y afirma con la cabeza como si le pareciera una buena idea.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 28
+      }
+    ]
+  },
+  {
+    "Id": 28,
+    "Tipo": 0,
+    "Personaje": "Ramiro",
+    "Texto": "Justo ir con esos dos. Es increible tu mala suerte. \nTanto te sorprendió que por poco hablás, por poco te quejás y rompés tu anonimato. \nNo hay que desesperar, tenés suficientes recursos para sobrevivir. \nTe acercás a los dos. Saludan con un gesto, sin hablar. La cosa no es con vos. \nMierda. Pero si apenas se miran. Esto va a estar difícil, estos amantes despechados no son un buen equipo. \nLos grupos ya están formados. El oficial va repartiendo las mochilas y las linternas. \nSon el anteúltimo grupo. Ya viste como a varios los dejaron sin linternas. Con la que hicieron estos es obvio que a vos no te van a dar. El oficial se para enfrente de la piba y la mira de arriba abajo. Se queda un buen rato así. Sonrié. Disfruta tener el poder. Y ahora el poder son esas linternas. \nEstá esperando ver la reacción del otro. Lo está probando para divertirse. \nVes la cara del tipo. Tiene la mandíbula apretada. La mirada hacia abajo. Pero está viendo todo y de todo lo que ve no hay nada que le guste. \nNo reacciones. Espera. Te está probando. Le repetís mentalmente como si pudiera escucharte.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 29
+      }
+    ]
+  },
+  {
+    "Id": 29,
+    "Tipo": 0,
+    "Personaje": "El toro",
+    "Texto": "Podrías reventarle la cabeza de una trompada. Pero tenés que estar en calma. Lo sabés. \nY ese tipo también lo sabe. Por eso te está provocando. \nÉl tiene el poder. Eso también lo sabe. \nNo querés levantar la mirada, pero lo hacés. \nEl oficial, con una sonrisa que con gusto le sacarías un par de dientes, le acerca y le aleja la linterna esperando ver la reacción de Lucrecia.",
+    "Opciones": [
+      {
+        "Texto": "Mantenerte en silencio y esperar",
+        "IdDestino": 30
+      },
+      {
+        "Texto": "Agarrar la linterna",
+        "IdDestino": 31
+      }
+    ]
+  },
+  {
+    "Id": 30,
+    "Tipo": 0,
+    "Personaje": "El toro",
+    "Texto": "Hiciste bien en esperar. \nAl poco tiempo el oficial parece aburrirse del juego. Le pega suavemente en la cintura con la linterna y después se la da. \nLucrecia levanta la mirada, los ojos rojos de odio contenido. \n—De nada. —Dice el oficial ampliando más la sonrisa. \nElla también podría sacarle un par de dientes si quisiera. La viste noquear a tipos más grandes y más fuertes. \nEl oficial se va y vos le ponés la mano en el hombro para tranquilizarla. Ella te agarra el antebrazo y su expresión se va aflojando. \nSe sonríen. No es momento para reprochar nada. Cuando vuelvan y estén en el gimnasio ya va a haber tiempo de hablar. \nTe ajustás la mochila. \nLucrecia guarda la linterna. Es la única que tienen para los dos. O para los tres en realidad. \nRecien ahora tenés en cuenta al hombrecito de bigotes. Le extendés la mano y él la estrecha. \nYa les tocá salir a ustedes. \nEl oficial abre una puerta blindada. Detrás esta el túnel que van a tener que recorrer hasta la ciudad. A salvo de los convertidos por lo menos hasta llegar. Ahí ya es otro cosa.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 34
+      }
+    ]
+  },
+  {
+    "Id": 31,
+    "Tipo": 0,
+    "Personaje": "El toro",
+    "Texto": "Extendés el brazo y agarrás la linterna. \nMás bien llevás la mano y la cerrás. \nAhora ambos la tienen. \nEl oficial te mira sin dejar de sonreír, pero es claro que no le gusta nada lo que estás haciendo. \nComo en un duelo, se mirán a los ojos sin que ninguno de el primer paso.",
+    "Opciones": [
+      {
+        "Texto": "Sacar la mano de la linterna",
+        "IdDestino": 32
+      },
+      {
+        "Texto": "Tironear",
+        "IdDestino": 33
+      }
+    ]
+  },
+  {
+    "Id": 32,
+    "Tipo": 0,
+    "Personaje": "El toro",
+    "Texto": "Sacás la mano, pero no dejás de mirarlo a los ojos. \nNo importa ese gesto. Sabés que perdiste y él también lo sabe. \nNo te esperabas el golpe. Los vidrios de la linterna te estallan sobre la cabeza. \nNo te movés. Aunque sentís que la sangre te cae de la frente. \nAunque tenés que cerrar un ojo para que la sangre no entre. No te movés.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 34
+      }
+    ]
+  },
+  {
+    "Id": 33,
+    "Tipo": 0,
+    "Personaje": "El toro",
+    "Texto": "Tironeás. \nTe es más fácil de lo que esperabas. \nEl oficial no se esperaba que lo hicieras. \nNo solamente porque no hubo resistencia, sino porque abre la boca y levanta las cejas. \nEstá sorprendido. \nPero rápidamente elige volver a su expresión divertida. Es obvio que esto no lo divierte. Otro oficial se acerca con las manos en el arma. \nÉl lo detiene con un gesto. Afirma con la cabeza, mirandote y sin dijar de sonreir. \nMuy bien grandote. Y después mirando al otro oficial. Dale linterna a los tres. \nAntes de darse vuelta para irse con otro grupo vez su verdadera expresión. El odio se enciende en sus ojos. \nVas a tener que ir con cuidado. Nadie que miré de esa manera es capaz de olvidar.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 34
+      }
+    ]
+  },
+  {
+    "Id": 34,
+    "Tipo": 0,
+    "Personaje": "El cazador",
+    "Texto": "Te cubrís con la capucha y empezás a caminar. Lento. No querés gastar energía. \nHace rato que nada se mueve en la ciudad. \nEl hambre te rasguña desde adentro. No mucho, pero sabés que empieza así. \nCon los años aprendiste a calcular las etapas. No viene de pronto. Va subiendo muy lentamente en forma de dolor en todo el cuerpo. \nTarda en volverse insoportable. A veces, incluso semanas. Pero cuando llega ese punto, aunque comas, el dolor tarda días en borrarse por completo. \nTe agachás. No lo hacés rapido. Están lejos. \nLas tres mochilas no dejan dudas: son buscadores. \nEstán a menos de cien metros, alejándose. \nTe levantás y los seguís oculto entre los autos. Mantenés la distancia. \nUno de ellos los sobrepasa por más de una cabeza a los otros dos. \nNo importa. El tamaño no es problema. \nLos ves desaparecer doblando una esquina y te apresurás para no perderlos. \nAntes de llegar tu instinto te dice que hay silenciosos. Y tu instinto no falla, nunca falla. \nLos ves aparecer. Son cinco y van derecho hacia los buscadores.",
+    "Opciones": [
+      {
+        "Texto": "Dejar que los sigan",
+        "IdDestino": 35
+      },
+      {
+        "Texto": "Distraerlos",
+        "IdDestino": 36
+      }
+    ]
+  },
+  {
+    "Id": 35,
+    "Tipo": 0,
+    "Personaje": "El toro",
+    "Texto": "Mirás a Lucrecia y le decís que no deben estar muy lejos. \nElla afirma con la cabeza. Sabé que no estás hablando del supermercado ni de ninguno de otro de los puntos que los mandaron a investigar. \nObservás a Ramiro de reojo. Se lo vas a tener que explicar. \nA él no lo conocés, pero lo que creés conocés es su respuesta. \n34, la voz sale fuerte desde el comunicador. Demasiado fuerte. \nLe hacés un gesto a los demás para que frenen. \nSe agachan sobre el costado de un auto que tiene todas las puertas abiertas. \nTrein... \nContestás antes de que siga hablando. \nAcá treinta y cuatro. Estamos afuera. \nOh, perdón treinta y cuatro, ¿estoy hablando muy alto? \nDecime que querés. \nSolamente saber si andan bien, si necesitan algo. \nEstamos perfecto. Yendo al punto de calle Azcuenaga, el supermercado. \nExcelente, les deseo la mejor de las suertes. Cambio y fuera treinta y tres. \nReventarías ese aparato en el asfalto, aunque en realidad quisieras reventarle la cabeza a ese estupido. \nNo podés apagarlo, esa es la regla, y al que no la cumple sabés lo que pasa. La perilla del volumen está arrancada. \nTranquilo, tenés que estar tranquilo. Mirás a los demás. \nRamiro gira la cabeza con la rapidez de un animal salvaje. \nLos tres se incorporan y los ven: cinco convertidos dan pasos apresurados. \nNo tenés tiempo para pensar.",
+    "Opciones": [
+      {
+        "Texto": "Huir",
+        "IdDestino": 37
+      },
+      {
+        "Texto": "Pelear",
+        "IdDestino": 38
+      }
+    ]
+  },
+  {
+    "Id": 36,
+    "Tipo": 0,
+    "Personaje": "El toro",
+    "Texto": "Mirás a Lucrecia y le decís que no deben estar muy lejos. \nElla afirma con la cabeza. Sabé que no estás hablando del supermercado ni de ninguno de otro de los puntos que los mandaron a investigar. \nObservás a Ramiro de reojo. Se lo vas a tener que explicar. \nA él no lo conocés, pero lo que creés conocer es su respuesta. \nUn estruendo de metales te pone en alerta. \nSe agachan y esperan. \nSilencio. \nLes decís a los demás que esperen ahí y caminás oculto hasta la esquina desde donde vino el sonido. \nUno convertidos se alejan. \n¿Qué? \n¿Lo viste realmente? \n¿Alguien se acaba de ocultar detrás de esa camioneta blanca? \nNo fue un convertido. No se mueven así. \nMirás a donde está Lucrecia. Están esperando una respuesta. \nVolvés a observar la camioneta. Nada se mueve ahora. Puede que haya sido otra cosa. \nAdemás, estaba demasiado cerca de los convertidos. \nAlgunos dicen que tienen un olfato agudo. \nMejor volver. ¿O no?",
+    "Opciones": [
+      {
+        "Texto": "Volver",
+        "IdDestino": 39
+      },
+      {
+        "Texto": "Investigar",
+        "IdDestino": 40
+      }
+    ]
+  },
+  {
+    "Id": 37,
+    "Tipo": 0,
+    "Personaje": "El toro",
+    "Texto": "Te levantás de un salto y los demás te imitan. \nLucrecia tropieza a los pocos metros. La agarrás del brazo y la levantás. \nLos convertidos son lentos. Pero a medida que se acercán a su presa aumentan la velocidad. \nEstán acortando la distancia. \nRamiro les hace un gesto para que se apuren. \nNo va a ser tan fácil perderlos. \nUn convertido se adelanta del grupo.",
+    "Opciones": [
+      {
+        "Texto": "Seguir huyendo",
+        "IdDestino": 41
+      },
+      {
+        "Texto": "Atacar al que está más cerca",
+        "IdDestino": 42
+      }
+    ]
+  },
+  {
+    "Id": 38,
+    "Tipo": 0,
+    "Personaje": "El toro",
+    "Texto": "Metés al mano en el bolsillo y sacás las manoplas de acero. \nLos nudillos te brillan. \nLas chocas entre sí y esperás. \nLucrecia aparece al lado tuyo con un hierro que sacó de algún lado. \nLe dirías que se aleje, pero sabés cual va a ser su respuesta. \nCinco.\nNo corren.\nNunca corren.\nPero avanzan cada vez más rapido.\nEl primero está a cinco metros. Flaco. La piel colgando del cuello. Los ojos vacíos excepto por el hambre.\nViene directo a vos.\nDas un paso adelante.\nLas manoplas hacen lo suyo.\nEl cráneo cede más fácil de lo que debería y el cuerpo cae sin peso. \nEl segundo entra por la izquierda.\nLucrecia se adelanta antes de que puedas decir nada y le aplasta el costado derecho de la sien. Da un tirón y el hierro sale desparramando carne y sangre. \nPero no alcanza.\nEl convertido la agarra del brazo.\nVos das dos pasos largos y con un cross la mandíbula sale volando. No esperás. Un recto a la frente termina el trabajo. \nLos otros tres vienen más atrás. Están muy juntos y eso es demasiado peligroso. \nMirás a Lucrecia. Tienen que escapar.",
+    "Opciones": [
+      {
+        "Texto": "Seguir huyendo",
+        "IdDestino": 41
+      }
+    ]
+  },
+  {
+    "Id": 39,
+    "Tipo": 0,
+    "Personaje": "El cazador",
+    "Texto": "Te asomás otra vez por uno de los costados de la camioneta. \nEl tipo se está yendo. \nTe sería imposible enfrentarlo y no creés que sea de los que se asustan con facilidad. \nVolvés a mirar: ya dio vuelta la esquina. Del otro lado los silenciosos ya no se ven. \nTe incorporás y vas hacia donde están esos tres. \nNo estás seguro si te vio o no. Tenés que tener un poco más de cuidado al seguirlo. Solo eso.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 43
+      }
+    ]
+  },
+  {
+    "Id": 40,
+    "Tipo": 0,
+    "Personaje": "El cazador",
+    "Texto": "Se está acercando. \nO al menos eso te parece oir. \nNo querés asomarte. \nSí. Ahora estás seguro. Tenés que hacer algo. \nEl capot de la camioneta está abierto. \nEstirás el brazo para quitar la traba. \nUn poco más. \nTus dedos ya lo rozan. \nLo lográs y el estruendo que hace al caer retumba más de lo que esperabas. \nMejor así. \nLos silenciosos están dándose vuelta dando gruñidos. \nTe asomás. El tipo vuelve sobre sus pasos.",
+    "Opciones": [
+      {
+        "Texto": "Pelear",
+        "IdDestino": 38
+      }
+    ]
+  },
+  {
+    "Id": 41,
+    "Tipo": 0,
+    "Personaje": "El toro",
+    "Texto": "Seguís corriendo. \nDoblan una esquina y se encuentran con una de esas barreras que el ejercito hizo para intentar contender a los convertidos. \nSabés como salió. \nDos vallas abiertas permiten que Ramiro pase. \nLucrecia tambien puede. \nVos lo intentás, pero no pásas. \nEmpujan para intentar abrir un poco más. Imposible. \nLa expresión de Lucrecia te pone en alerta. \nEstán por llegar. \nLe gritás que se corra y te avalanzás con todo tu peso. \nLa valla cedé y caes rodando por el suelo. \nLucrecia te ayuda a levantarte y se alejan sin mirar atrás.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 44
+      }
+    ]
+  },
+  {
+    "Id": 42,
+    "Tipo": 0,
+    "Personaje": "El toro",
+    "Texto": "Te das la vuelta ya con la guardia en alto. \nEl convertido abre la boca. Los dientes podridos y los hilos de babas amarillentas parecen preparase para morder. \nLo dejás venir. \nEsperás. \nUn poco más. \nMantenés la calma. \nAhora. \nLlevás el peso a tu pie izquierdo y girás esquivandola. \nEsa cosa sigue de largo. \nVez como sus ojos te siguen, pero su cuerpo sigue. \nBalanceas el peso y el derechazo sale desde tu pie. \nUn latigazo certero que le revienta la sien. \nSe tambalea unos segundos y cae. \nVos ya estás corriendo otra vez.",
+    "Opciones": [
+      {
+        "Texto": "Seguir huyendo",
+        "IdDestino": 41
+      }
+    ]
+  },
+  {
+    "Id": 43,
+    "Tipo": 0,
+    "Personaje": "Ramiro",
+    "Texto": "Te tocás el bigote mientras mirás los libros de uno de los estantes. \nEsa librería en un primer piso es un buen refugio. \nPero no entendés por qué están ahí. Los lugares donde tienen que buscar ya se los designaron. \nEsos dos te miran cada tanto. Están en la otra punta, hablando en voz baja. \nTe hacés el distraído intentando agarrar un libro y el lomo se deshace. La humedad los convirtió en una pasta. \nEstá bien que no les preguntés. Tal vez estén hablando cuestiones personales. Algo te dice que no. \nEl Toro se acerca. Su expresión es la de alguien que quiere hablar en serio.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 45
+      }
+    ]
+  },
+  {
+    "Id": 44,
+    "Tipo": 0,
+    "Personaje": "Ramiro",
+    "Texto": "Te tocás el bigote mientras mirás los libros de uno de los estantes. \nEsa librería en un primer piso es un buen refugio para recuperar el aire. \nHace diez minutos que lograron perder a los convertidos. Aunque \"lograr\" es mucho decir: vos corriste para tu lado y por suerte terminaste en el mismo lugar que ellos. \nIntentás agarrar un libro y el lomo se deshace. La humedad los ha convertido en una pasta. \nEsos dos te miran cada tanto. Están en la otra punta, hablando en voz baja. Seguro hablan de vos. \nEstá bien que no los ayudaste. ¿Pero qué esperaban? \nNo sos un héroe. Y tampoco conociste a ninguno en nueve salidas como buscador. \nEl Toro se acerca. Su expresión no es la de alguien que vaya a reprocharte nada, pero sí la de alguien que quiere hablar en serio.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 45
+      }
+    ]
+  },
+  {
+    "Id": 45,
+    "Tipo": 0,
+    "Personaje": "Ramiro",
+    "Texto": "El toro te clava la mirada. No parpadea. Después gira la cabeza buscándo a Lucrecia. Ella asiente en silencio. Era la aprobación que parecia buscar. \n No pasan más de cinco minutos hasta que lo dice todo: habla de un sobrino que salió y que no volvió más; habla de su hermana y de un pedido desesperado, de encontrar la verdad; de Lucrecia y de cómo se enlistó sin decirle nada. \n Les creés. La historia es demasiado larga y compleja como para que se la hayan inventado. También sabés lo que viene después. Entendés por qué te está contando todo eso. \n Y entonces lo ves venir. \n No lo dice. No hace falta. Todo ese relato es la antesala. \n La elección ya está ahí, esperándote: ir con ellos o seguir solo. \n No lo plantea en voz alta. Pero sabés que tenés que elegir.",
+    "Opciones": [
+      {
+        "Texto": "Los voy a acompañar",
+        "IdDestino": 46
+      },
+      {
+        "Texto": "No cuenten conmigo, los suyos no son mis problemas",
+        "IdDestino": 47
+      },
+      {
+        "Texto": "Los quisiera acompañar, pero necesito que esta salida valga la pena",
+        "IdDestino": 48
+      }
+    ]
+  },
+  {
+    "Id": 46,
+    "Tipo": 1,
+    "Personaje": "Ramiro",
+    "Texto": "Gracias, Ramiro. La verdad es que dudaba de que vayas a aceptar. Cuando terminemos con esto podemos pasar por algun de los puntos del mapa. Lo que encontremos es tuyo.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 49
+      }
+    ]
+  },
+  {
+    "Id": 47,
+    "Tipo": 1,
+    "Personaje": "Ramiro",
+    "Texto": "Y los tuyos desde ahora tampoco son nuestros.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 50
+      }
+    ]
+  },
+  {
+    "Id": 48,
+    "Tipo": 1,
+    "Personaje": "Ramiro",
+    "Texto": "Entiendo lo que decís. Lo único que podemos ofrecerte es que una vez que hayamos terminado con lo de Octavio busquemos algo en los puntos del mapa y te lo quedés vos.",
+    "Opciones": [
+      {
+        "Texto": "Bueno, si es así podría acompañarlos",
+        "IdDestino": 46
+      },
+      {
+        "Texto": "Gracias, pero de verdad necesito conseguir todo lo que pueda. Ir con ustedes me va a atrasar",
+        "IdDestino": 51
+      }
+    ]
+  },
+  {
+    "Id": 49,
+    "Tipo": 0,
+    "Personaje": "El cazador",
+    "Texto": "Los ves salir a los tres. Mejor así, que estén juntos te facilita todo. Las trampas están ubicadas en varios lados, pero es mejor atraparlos a todos de una vez. No es un problema que alguien se te escape, pero mejor asegurarse. Te movés despacio. No como ellos. Ellos pisan fuerte, arrastran cosas, y respiran como si eso no fuera también un peligro. Vos no. Vos aprendiste hace tiempo. El hambre enseña rápido. Te deslizás entre los restos de autos. No los mirás directo; no hace falta. Los escuchás. Pasás la lengua por los labios resecos. Secos. Siempre secos. Las trampas están listas. Te volviste un cazador. Pero uno sin armas. Ya no sirven. Lo que hacés es mejor. Más limpio. Más seguro.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 52
+      }
+    ]
+  },
+  {
+    "Id": 50,
+    "Tipo": 0,
+    "Personaje": "El cazador",
+    "Texto": "Ves salir a la mujer con el grandote. Hubierás preferido que se mantengan juntos, pero mejor así. No sabés quien era el tercero. Pero podés asegurar que sabía como moverse. No debía ser la primera vez como buscador. No es que no confiás en tus trampas, pero es mejor no correr riesgos. Te movés despacio. No como ellos. Ellos pisan fuerte, arrastran cosas, y respiran como si eso no fuera también un peligro. Vos no. Vos aprendiste hace tiempo. El hambre enseña rápido. Te deslizás entre los restos de autos. No los mirás directo; no hace falta. Los escuchás. Pasás la lengua por los labios resecos. Siempre secos. Las trampas están listas. Te volviste un cazador. Pero uno sin armas. Ya no sirven. Lo que hacés es mejor. Más limpio. Más seguro.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 52
+      }
+    ]
+  },
+  {
+    "Id": 51,
+    "Tipo": 1,
+    "Personaje": "Ramiro",
+    "Texto": "Gracias, pero de verdad necesito conseguir todo lo que pueda. Ir con ustedes me va a atrasar.",
+    "Opciones": [
+      {
+        "Texto": "Continuar",
+        "IdDestino": 50
+      }
+    ]
+  },
+  {
+    "Id": 52,
+    "Tipo": 0,
+    "Personaje": "El toro",
+    "Texto": "No podés sacarte la mala sensación del cuerpo. Es como esa misma de cuando peleabas. Sabías, antes de verlo, que estaba por llegar el golpe. Intentás no pensar demasiado. Sacar esa idea de la cabeza. Pero no es una idea y en tu cabeza no hay nada. Está en todo tu cuerpo. Estás bajo presión. Tiene que ser eso. O puede que sea por lo de Ramiro; en el fondo tenías alguna esperanza de que los acompañara. Hubiera sido de ayuda: él conoce la ciudad. Mirás a Lucrecia que te devuelve una mirada de preocupación. No me pasa nada, le decís. Pero tu expresión debe estar diciendo otra cosa. Los minutos siguientes los caminan en silencio.",
+    "Opciones": []
+  }
+]

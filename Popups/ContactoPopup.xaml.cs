@@ -16,6 +16,11 @@ public partial class ContactoPopup : Popup
         await Launcher.Default.OpenAsync("https://wa.me/5492262306262");
     }
 
+    private async void Ig_Clicked(object sender, EventArgs e)
+    {
+        await Launcher.Default.OpenAsync("https://www.instagram.com/lechuzagames/");
+    }
+
     private async void Mail_Clicked(object sender, EventArgs e)
     {
         await Launcher.Default.OpenAsync("mailto:emanuelshmarin@gmail.com");

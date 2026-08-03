@@ -21,8 +21,8 @@
 
         <!-- Contenedor para los botones, alineado al final de la pantalla -->
         <VerticalStackLayout Grid.Row="1"
-                             Padding="30, 0, 30, 40"
-                             Spacing="15"
+                             Padding="30, -10, 30, 40"
+                             Spacing="10"
                              HorizontalOptions="Center"
                              VerticalOptions="Center">
             <Button x:Name="Leer" Text="NUEVA LECTURA" Clicked="leerHistoria" FontFamily="Roboto"/>

@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="historia_interactiva" mvid="0ca2d9ef02334f1d8465edb62c04451d">
+  <java-to-managed>
+    <entry java-name="crc640a6f26d72e384d71/MainActivity" managed-name="historia_interactiva.MainActivity, historia_interactiva" managed-type-token-id="33554453" />
+    <entry java-name="crc640a6f26d72e384d71/MainApplication" managed-name="historia_interactiva.MainApplication, historia_interactiva" managed-type-token-id="33554454" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc640a6f26d72e384d71/MainActivity" managed-name="historia_interactiva.MainActivity, historia_interactiva" managed-type-token-id="33554453" />
+    <entry java-name="crc640a6f26d72e384d71/MainApplication" managed-name="historia_interactiva.MainApplication, historia_interactiva" managed-type-token-id="33554454" />
+  </managed-to-java>
+</api>

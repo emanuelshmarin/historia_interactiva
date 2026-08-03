@@ -423,230 +423,230 @@ target triple = "x86_64-unknown-linux-android21"
 		i32 7842472; uint32_t buffer_offset
 	}, ; 81: Xamarin.KotlinX.Serialization.Core.Jvm
 	%struct.CompressedAssemblyDescriptor {
-		i32 146432, ; uint32_t uncompressed_file_size
+		i32 148480, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
 		i32 7934120; uint32_t buffer_offset
 	}, ; 82: historia_interactiva
 	%struct.CompressedAssemblyDescriptor {
 		i32 24576, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 8080552; uint32_t buffer_offset
+		i32 8082600; uint32_t buffer_offset
 	}, ; 83: System.Collections.Concurrent
 	%struct.CompressedAssemblyDescriptor {
 		i32 22528, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 8105128; uint32_t buffer_offset
+		i32 8107176; uint32_t buffer_offset
 	}, ; 84: System.Collections.Immutable
 	%struct.CompressedAssemblyDescriptor {
 		i32 17408, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 8127656; uint32_t buffer_offset
+		i32 8129704; uint32_t buffer_offset
 	}, ; 85: System.Collections.NonGeneric
 	%struct.CompressedAssemblyDescriptor {
 		i32 10752, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 8145064; uint32_t buffer_offset
+		i32 8147112; uint32_t buffer_offset
 	}, ; 86: System.Collections.Specialized
 	%struct.CompressedAssemblyDescriptor {
 		i32 31232, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 8155816; uint32_t buffer_offset
+		i32 8157864; uint32_t buffer_offset
 	}, ; 87: System.Collections
 	%struct.CompressedAssemblyDescriptor {
 		i32 11776, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 8187048; uint32_t buffer_offset
+		i32 8189096; uint32_t buffer_offset
 	}, ; 88: System.ComponentModel.Primitives
 	%struct.CompressedAssemblyDescriptor {
 		i32 94720, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 8198824; uint32_t buffer_offset
+		i32 8200872; uint32_t buffer_offset
 	}, ; 89: System.ComponentModel.TypeConverter
 	%struct.CompressedAssemblyDescriptor {
 		i32 5120, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 8293544; uint32_t buffer_offset
+		i32 8295592; uint32_t buffer_offset
 	}, ; 90: System.ComponentModel
 	%struct.CompressedAssemblyDescriptor {
 		i32 11776, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 8298664; uint32_t buffer_offset
+		i32 8300712; uint32_t buffer_offset
 	}, ; 91: System.Console
 	%struct.CompressedAssemblyDescriptor {
 		i32 40448, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 8310440; uint32_t buffer_offset
+		i32 8312488; uint32_t buffer_offset
 	}, ; 92: System.Diagnostics.DiagnosticSource
 	%struct.CompressedAssemblyDescriptor {
 		i32 17920, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 8350888; uint32_t buffer_offset
+		i32 8352936; uint32_t buffer_offset
 	}, ; 93: System.Diagnostics.TraceSource
 	%struct.CompressedAssemblyDescriptor {
 		i32 11776, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 8368808; uint32_t buffer_offset
+		i32 8370856; uint32_t buffer_offset
 	}, ; 94: System.Drawing.Primitives
 	%struct.CompressedAssemblyDescriptor {
 		i32 5120, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 8380584; uint32_t buffer_offset
+		i32 8382632; uint32_t buffer_offset
 	}, ; 95: System.Drawing
 	%struct.CompressedAssemblyDescriptor {
 		i32 60416, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 8385704; uint32_t buffer_offset
+		i32 8387752; uint32_t buffer_offset
 	}, ; 96: System.Formats.Asn1
 	%struct.CompressedAssemblyDescriptor {
 		i32 22016, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 8446120; uint32_t buffer_offset
+		i32 8448168; uint32_t buffer_offset
 	}, ; 97: System.IO.Compression.Brotli
 	%struct.CompressedAssemblyDescriptor {
 		i32 31744, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 8468136; uint32_t buffer_offset
+		i32 8470184; uint32_t buffer_offset
 	}, ; 98: System.IO.Compression
 	%struct.CompressedAssemblyDescriptor {
 		i32 6144, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 8499880; uint32_t buffer_offset
+		i32 8501928; uint32_t buffer_offset
 	}, ; 99: System.IO.Pipelines
 	%struct.CompressedAssemblyDescriptor {
 		i32 354816, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 8506024; uint32_t buffer_offset
+		i32 8508072; uint32_t buffer_offset
 	}, ; 100: System.Linq.Expressions
 	%struct.CompressedAssemblyDescriptor {
 		i32 62464, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 8860840; uint32_t buffer_offset
+		i32 8862888; uint32_t buffer_offset
 	}, ; 101: System.Linq
 	%struct.CompressedAssemblyDescriptor {
 		i32 14336, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 8923304; uint32_t buffer_offset
+		i32 8925352; uint32_t buffer_offset
 	}, ; 102: System.Memory
 	%struct.CompressedAssemblyDescriptor {
 		i32 122368, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 8937640; uint32_t buffer_offset
+		i32 8939688; uint32_t buffer_offset
 	}, ; 103: System.Net.Http
 	%struct.CompressedAssemblyDescriptor {
 		i32 38912, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 9060008; uint32_t buffer_offset
+		i32 9062056; uint32_t buffer_offset
 	}, ; 104: System.Net.Primitives
 	%struct.CompressedAssemblyDescriptor {
 		i32 7168, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 9098920; uint32_t buffer_offset
+		i32 9100968; uint32_t buffer_offset
 	}, ; 105: System.Net.Requests
 	%struct.CompressedAssemblyDescriptor {
 		i32 5120, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 9106088; uint32_t buffer_offset
+		i32 9108136; uint32_t buffer_offset
 	}, ; 106: System.Numerics.Vectors
 	%struct.CompressedAssemblyDescriptor {
 		i32 17920, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 9111208; uint32_t buffer_offset
+		i32 9113256; uint32_t buffer_offset
 	}, ; 107: System.ObjectModel
 	%struct.CompressedAssemblyDescriptor {
 		i32 72704, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 9129128; uint32_t buffer_offset
+		i32 9131176; uint32_t buffer_offset
 	}, ; 108: System.Private.Uri
 	%struct.CompressedAssemblyDescriptor {
 		i32 396288, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 9201832; uint32_t buffer_offset
+		i32 9203880; uint32_t buffer_offset
 	}, ; 109: System.Private.Xml
 	%struct.CompressedAssemblyDescriptor {
 		i32 9216, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 9598120; uint32_t buffer_offset
+		i32 9600168; uint32_t buffer_offset
 	}, ; 110: System.Runtime.InteropServices
 	%struct.CompressedAssemblyDescriptor {
 		i32 5120, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 9607336; uint32_t buffer_offset
+		i32 9609384; uint32_t buffer_offset
 	}, ; 111: System.Runtime.Loader
 	%struct.CompressedAssemblyDescriptor {
 		i32 77824, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 9612456; uint32_t buffer_offset
+		i32 9614504; uint32_t buffer_offset
 	}, ; 112: System.Runtime.Numerics
 	%struct.CompressedAssemblyDescriptor {
 		i32 14336, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 9690280; uint32_t buffer_offset
+		i32 9692328; uint32_t buffer_offset
 	}, ; 113: System.Runtime
 	%struct.CompressedAssemblyDescriptor {
 		i32 123904, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 9704616; uint32_t buffer_offset
+		i32 9706664; uint32_t buffer_offset
 	}, ; 114: System.Security.Cryptography
 	%struct.CompressedAssemblyDescriptor {
 		i32 29696, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 9828520; uint32_t buffer_offset
+		i32 9830568; uint32_t buffer_offset
 	}, ; 115: System.Text.Encodings.Web
 	%struct.CompressedAssemblyDescriptor {
 		i32 376320, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 9858216; uint32_t buffer_offset
+		i32 9860264; uint32_t buffer_offset
 	}, ; 116: System.Text.Json
 	%struct.CompressedAssemblyDescriptor {
 		i32 325120, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 10234536; uint32_t buffer_offset
+		i32 10236584; uint32_t buffer_offset
 	}, ; 117: System.Text.RegularExpressions
 	%struct.CompressedAssemblyDescriptor {
 		i32 5120, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 10559656; uint32_t buffer_offset
+		i32 10561704; uint32_t buffer_offset
 	}, ; 118: System.Threading.Thread
 	%struct.CompressedAssemblyDescriptor {
 		i32 12288, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 10564776; uint32_t buffer_offset
+		i32 10566824; uint32_t buffer_offset
 	}, ; 119: System.Threading
 	%struct.CompressedAssemblyDescriptor {
 		i32 5120, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 10577064; uint32_t buffer_offset
+		i32 10579112; uint32_t buffer_offset
 	}, ; 120: System.Xml.ReaderWriter
 	%struct.CompressedAssemblyDescriptor {
 		i32 5120, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 10582184; uint32_t buffer_offset
+		i32 10584232; uint32_t buffer_offset
 	}, ; 121: System
 	%struct.CompressedAssemblyDescriptor {
-		i32 2015744, ; uint32_t uncompressed_file_size
+		i32 2016256, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 10587304; uint32_t buffer_offset
+		i32 10589352; uint32_t buffer_offset
 	}, ; 122: System.Private.CoreLib
 	%struct.CompressedAssemblyDescriptor {
 		i32 171008, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 12603048; uint32_t buffer_offset
+		i32 12605608; uint32_t buffer_offset
 	}, ; 123: Java.Interop
 	%struct.CompressedAssemblyDescriptor {
 		i32 22368, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 12774056; uint32_t buffer_offset
+		i32 12776616; uint32_t buffer_offset
 	}, ; 124: Mono.Android.Runtime
 	%struct.CompressedAssemblyDescriptor {
 		i32 2100736, ; uint32_t uncompressed_file_size
 		i1 false, ; bool loaded
-		i32 12796424; uint32_t buffer_offset
+		i32 12798984; uint32_t buffer_offset
 	} ; 125: Mono.Android
 ], align 16
 
-@uncompressed_assemblies_data_size = dso_local local_unnamed_addr constant i32 14897160, align 4
+@uncompressed_assemblies_data_size = dso_local local_unnamed_addr constant i32 14899720, align 4
 
-@uncompressed_assemblies_data_buffer = dso_local local_unnamed_addr global [14897160 x i8] zeroinitializer, align 16
+@uncompressed_assemblies_data_buffer = dso_local local_unnamed_addr global [14899720 x i8] zeroinitializer, align 16
 
 ; Metadata
 !llvm.module.flags = !{!0, !1}

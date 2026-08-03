@@ -18,21 +18,22 @@ StrokeShape="RoundRectangle 25">
         Opacity="0.4"/>
         </Border.Shadow>
         <VerticalStackLayout>
-            <Label 
-            Margin="10,20"
-            FontSize="18"
-            FontFamily="Roboto"
-            Text="¿Estás seguro de que querés empezar una lectura desde cero?"
-            VerticalOptions="Center" 
-            HorizontalOptions="Center" />
-            <Label 
-            Margin="10,20"
-            FontSize="18"
-            FontFamily="Roboto"
-            Text="Al hacerlo vas a perder todos tus avances."
-            FontAttributes="Bold"
-            VerticalOptions="Center" 
-            HorizontalOptions="Center" />
+            <Label
+                Margin="10,20"
+    FontSize="18"
+    FontFamily="Roboto"
+    VerticalOptions="Center"
+    HorizontalOptions="Center">
+
+                <Label.FormattedText>
+                <FormattedString>
+                    <Span Text="¿Estás seguro de que querés empezar una lectura desde cero? " />
+                    <Span Text="Al hacerlo vas a perder todos tus avances."
+                  FontAttributes="Bold" />
+                </FormattedString>
+                </Label.FormattedText>
+
+            </Label>
 
             <HorizontalStackLayout
             HorizontalOptions="Center"

@@ -1,5 +1,6 @@
 ﻿using CommunityToolkit.Maui.Extensions;
 using historia_interactiva.Popups;
+using historia_interactiva.Servicios;
 using System.Reflection.Metadata.Ecma335;
 
 namespace historia_interactiva
@@ -13,7 +14,11 @@ namespace historia_interactiva
 
         private async void leerHistoria(object sender, EventArgs e)
         {
-            if (LecturaPage.ObtenerEscenaActual() == 0)
+            GuardadoServicio guardado = new GuardadoServicio();
+
+            int escenaGuardada = guardado.CargarEscena();
+
+            if (escenaGuardada == 0)
             {
                 await Shell.Current.GoToAsync(
                 $"{nameof(LecturaPage)}?escena={0}");
